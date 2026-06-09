@@ -1,0 +1,412 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Montserrat";
+}
+
+html{
+}
+:root{
+    --primary-color: green;
+}
+body {
+}
+body header{
+    box-shadow: 1px 1px 5px #088000 ;
+    margin-bottom: 5px;
+    position: fixed;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.2); /* semi-transparent */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* Safari support */
+    z-index: 1;
+}
+body header nav{
+    display: flex;
+    justify-content: space-between;
+    height: 10vh;
+    padding: 0px 100px;
+}
+body header nav .logo{
+    display: flex;
+    font-weight: bolder;
+    align-items: center;
+    width: 40%;
+    cursor: pointer;
+}
+body header nav .logo strong{
+    color: #088000;
+    font-weight: bold;
+}
+body header nav .logo p{
+    font-size: 25px;
+    text-shadow: 5px 4px 15px black;
+}
+
+body header .nav_links{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    width: 60%;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+body header .nav_links li {
+    font-weight: 500;
+}
+
+body header .nav_links .nav_button{
+    background-color: #088000;
+    padding: 10px;
+    border-radius: 20px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    transition: all 0.15s ease;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+/* Hover Effect */
+body header .nav_links .nav_button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Click / Press Effect */
+body header .nav_links .nav_button:active{
+    transform: translateY(2px) scale(0.97);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+body header .nav_links .nav_button::after{
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 0;
+}
+body header .nav_links li a{
+    text-decoration: none;
+    position: relative;
+    padding-bottom: 5px;
+    color: #088000;
+    font-size: 20px;
+}
+
+body header .nav_links li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0; 
+    height: 2px;
+    background-color: #088000;
+    transition: width 0.3s ease;
+}
+
+body header .nav_links li a:hover::after {
+    width: 100%; 
+}
+body header .nav_links li a:hover{
+    text-shadow: 2px 2px 10px black;
+}
+body main{
+    display: flex;
+    flex-direction: column;
+    padding: 0px 100px;
+}
+body main .creativity_section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: fit-content;   
+    flex-wrap: wrap;
+    margin: 80px 0px;
+}
+body main .creativity_section .info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 50%;
+    gap: 30px;
+}
+body main .creativity_section .info h1{
+    font-size: clamp(1rem, 3vw, 5rem);
+    width: 70%;
+}
+body main .creativity_section .info p{
+    width: 50%;
+    font-weight: 600;
+    font-size: 20px;
+}
+body main .creativity_section .info button {
+    background-color: #088000;
+    padding: 10px;
+    border-radius: 20px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    width: fit-content;
+    cursor: pointer;
+
+    border: none;
+    transition: all 0.15s ease;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Hover Effect */
+body main .creativity_section .info button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Click / Press Effect */
+body main .creativity_section .info button:active {
+    transform: translateY(2px) scale(0.97);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+body main .creativity_section .logo_img{ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+}
+body main .creativity_section .logo_img img{
+    width: 514px;
+}
+
+main .satisfaction_section{
+    display: flex;
+    align-items: center;
+    height: fit-content;  
+    margin: 100px 0px;
+    flex-wrap: wrap;
+}
+main .satisfaction_section .logo_img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+}
+main .satisfaction_section .logo_img img{
+    height: 513;
+    width: 514px;
+}
+main .satisfaction_section .info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+    gap: 30px;
+    width: 50%;
+}
+main .satisfaction_section .info h1{
+    font-size: 64px;
+    width: 70%;
+    text-align: right;
+}
+main .satisfaction_section .info p{
+    width: 50%;
+    font-weight: 600;
+    font-size: 20px;
+    text-align: right;
+}
+main .satisfaction_section .info button{
+    background-color: #088000;
+    padding: 10px;
+    border-radius: 20px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    width: fit-content;
+}
+
+
+main .happy_client{
+    margin-top: 20px 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    height: 10vh;
+}
+main .happy_client h1{
+    font-size: 64px;
+}
+main .happy_client p{
+    font-weight: 600;
+    font-size: 20px;
+}
+main .happy_client button{
+    background-color: #088000;
+    padding: 10px;
+    border-radius: 20px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    width: fit-content;
+    cursor: pointer;
+}
+
+main .client_card{
+    display: flex;
+    height: fit-content;
+    gap: 80px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin: 150px -100px 0px -100px;
+    position: relative;
+    padding: 30px 0px;
+    overflow: hidden;
+    transition: transform 0.9ms ease;
+    cursor: pointer;
+}
+.card:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+main .client_card::before{
+    content: "";
+    height: 1043px;
+    width: 344px;
+    position: absolute;
+    left: 0px;
+    top: -34px;
+    z-index: 1;
+
+    background: linear-gradient(to right, #ffff, transparent);
+}
+
+main .client_card::after{
+    content: "";
+    height: 1043px;
+    width: 344px;
+    position: absolute;
+    right: 0px;
+    top: -34px;
+    z-index: 1;
+
+    background: linear-gradient(to left, #ffff, transparent);
+}
+main .client_card .card {
+    width: 382px;
+    height: 485px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border:3px solid #63c95c;  
+    border-radius: 20px;
+    margin-top: 100px;
+    gap: 10px;
+    box-shadow: 0px 30px 30px 2px rgba(0,0,0,0.5);
+    margin-bottom: 100px;
+}
+main .client_card .card .client_profile{
+    position: absolute;
+    top: -100px;
+}
+main .client_card .card .client_profile img{
+    width: 227px;
+    height: 227px;
+}
+
+main .client_card .card .client_info{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+main .client_card .card .client_info h2{}
+main .client_card .card .client_info p{
+    width: 80%;
+    text-align: center;
+}
+
+main .client_card .card_footer{
+    position: absolute;
+    bottom: 40px;
+}
+
+footer{
+    height: 60vh;
+    background-color: #088000;
+    position: relative;
+    padding: 0px 100px;
+    overflow: hidden;
+}
+footer .footer_image{
+    position: absolute;
+    top: 0px;
+    left: -0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer .footer_image img{
+}
+
+footer .footer_content{
+    display: flex;
+    justify-content: end;
+    height: 100%;
+    align-items: center;
+}
+footer .footer_content ul{
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    list-style: none;
+    gap: 40px;
+}
+footer .footer_content ul li{
+
+}
+
+footer .footer_content ul li:first-child{
+    font-weight: 700;
+    font-size: 24px;
+    color: white;
+}
+footer .footer_content ul li:nth-child(2){
+    font-weight: 400;
+    font-size: 20px;
+    text-decoration: none;
+    color: white;
+
+}
+footer .footer_content ul li:nth-child(3){
+    font-weight: 400;
+    font-size: 20px;
+    color: white;
+}
+footer .footer_content ul li a{
+    text-decoration: none;
+}
+footer .footer_content ul li button{
+    background-color: white;
+    padding: 10px;
+    border-radius: 20px;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    width: fit-content;
+    font-weight: 500;
+}
